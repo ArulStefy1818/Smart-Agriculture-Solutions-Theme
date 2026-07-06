@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Stackly Business</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--==========================
+SIDEBAR
+===========================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="admin.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Menu -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="admin.html" class="active">
+                <i class="fa-solid fa-gauge-high"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="farmers.html">
+                <i class="fa-solid fa-users"></i>
+                Farmers
+            </a>
+        </li>
+
+        <li>
+            <a href="consultants.html">
+                <i class="fa-solid fa-user-tie"></i>
+                Consultants
+            </a>
+        </li>
+
+        <li>
+            <a href="crop.html">
+                <i class="fa-solid fa-seedling"></i>
+                Crop Management
+            </a>
+        </li>
+
+        <li>
+            <a href="market.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Market Prices
+            </a>
+        </li>
+
+        <li>
+            <a href="setting.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--==========================
+MAIN CONTENT
+===========================-->
+
+<div class="main-content">
+
+<!--==========================
+TOPBAR
+===========================-->
+
+<header class="topbar">
+
+    <!-- Hamburger -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Page Title -->
+
+    <div class="page-title">
+
+        <h2>Admin Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="admin-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="adminEmail">
+
+                admin@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-shield"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--==================================
+FARMERS MANAGEMENT SECTION
+===================================-->
+
+<section class="farmers-dashboard">
+
+    <div class="farmers-header">
+
+        <div class="farmers-title">
+
+            <h1>Farmers Management</h1>
+
+            <p>
+                Manage registered farmers, monitor activities,
+                and track farming progress.
+            </p>
+
+        </div>
+
+        <a href="404.html" class="add-farmer-btn">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Add New Farmer
+
+        </a>
+
+    </div>
+
+    <!-- Statistics -->
+
+    <div class="farmer-stats-grid">
+
+        <div class="farmer-stat-card">
+
+            <div class="farmer-stat-icon">
+
+                <i class="fa-solid fa-users"></i>
+
+            </div>
+
+            <div>
+
+                <h2>1,250</h2>
+
+                <p>Total Farmers</p>
+
+            </div>
+
+        </div>
+
+        <div class="farmer-stat-card">
+
+            <div class="farmer-stat-icon">
+
+                <i class="fa-solid fa-user-check"></i>
+
+            </div>
+
+            <div>
+
+                <h2>1,180</h2>
+
+                <p>Active Farmers</p>
+
+            </div>
+
+        </div>
+
+        <div class="farmer-stat-card">
+
+            <div class="farmer-stat-icon">
+
+                <i class="fa-solid fa-user-clock"></i>
+
+            </div>
+
+            <div>
+
+                <h2>70</h2>
+
+                <p>Pending Approval</p>
+
+            </div>
+
+        </div>
+
+        <div class="farmer-stat-card">
+
+            <div class="farmer-stat-icon">
+
+                <i class="fa-solid fa-tractor"></i>
+
+            </div>
+
+            <div>
+
+                <h2>480</h2>
+
+                <p>Smart Farms</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    
+    <!-- Farmer Table -->
+
+    <div class="farmer-table-wrapper">
+
+        <table class="farmer-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Farmer</th>
+
+                    <th>Village</th>
+
+                    <th>Crop</th>
+
+                    <th>Land</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>F001</td>
+
+                    <td>Arun Kumar</td>
+
+                    <td>Chennai</td>
+
+                    <td>Paddy</td>
+
+                    <td>8 Acres</td>
+
+                    <td>
+
+                        <span class="farmer-active">
+
+                            Active
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>F002</td>
+
+                    <td>Rajesh</td>
+
+                    <td>Madurai</td>
+
+                    <td>Tomato</td>
+
+                    <td>5 Acres</td>
+
+                    <td>
+
+                        <span class="farmer-active">
+
+                            Active
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>F003</td>
+
+                    <td>Karthik</td>
+
+                    <td>Salem</td>
+
+                    <td>Banana</td>
+
+                    <td>12 Acres</td>
+
+                    <td>
+
+                        <span class="farmer-pending">
+
+                            Pending
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>F004</td>
+
+                    <td>Suresh</td>
+
+                    <td>Trichy</td>
+
+                    <td>Groundnut</td>
+
+                    <td>6 Acres</td>
+
+                    <td>
+
+                        <span class="farmer-active">
+
+                            Active
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>F005</td>
+
+                    <td>Vijay</td>
+
+                    <td>Coimbatore</td>
+
+                    <td>Sugarcane</td>
+
+                    <td>10 Acres</td>
+
+                    <td>
+
+                        <span class="farmer-active">
+
+                            Active
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

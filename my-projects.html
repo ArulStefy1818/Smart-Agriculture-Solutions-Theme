@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Client Dashboard | Smart Agriculture Solutions</title>
+
+<link rel="stylesheet" href="client.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--====================================
+SIDEBAR
+=====================================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="client.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Smart Agriculture Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="client.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="my-projects.html">
+                <i class="fa-solid fa-seedling"></i>
+                My Projects
+            </a>
+        </li>
+
+        <li>
+            <a href="crop-monitoring.html">
+                <i class="fa-solid fa-leaf"></i>
+                Crop Monitoring
+            </a>
+        </li>
+
+        <li>
+            <a href="iot-devices.html">
+                <i class="fa-solid fa-microchip"></i>
+                IoT Devices
+            </a>
+        </li>
+
+        <li>
+            <a href="analytics.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--====================================
+MAIN CONTENT
+=====================================-->
+
+<div class="main-content">
+
+<!--====================================
+TOPBAR
+=====================================-->
+
+<header class="topbar">
+
+    <!-- Menu -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Title -->
+
+    <div class="page-title">
+
+        <h2>Client Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="client-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="clientEmail">
+
+                client@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="client-profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--====================================
+MY PROJECTS SECTION
+=====================================-->
+
+<section class="my-projects">
+
+    <div class="section-title">
+        <h2>My Agriculture Projects</h2>
+        <p>Track and manage all your smart farming projects in real time.</p>
+    </div>
+
+    <div class="projects-container">
+
+        <!-- Project Card 1 -->
+        <div class="project-box">
+
+            <div class="project-header">
+                <h3>Smart Irrigation System</h3>
+                <span class="status in-progress">In Progress</span>
+            </div>
+
+            <p>
+                Automated irrigation system using soil moisture sensors
+                and IoT-based water control.
+            </p>
+
+            <div class="project-meta">
+
+                <div>
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>Start: 10 Jul 2026</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Deadline: 30 Aug 2026</span>
+                </div>
+
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:70%;"></div>
+            </div>
+
+            <div class="project-footer">
+
+                <button class="btn view-btn">
+                    <i class="fa-solid fa-eye"></i> View
+                </button>
+
+                <button class="btn update-btn">
+                    <i class="fa-solid fa-pen"></i> Update
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="project-box">
+
+            <div class="project-header">
+                <h3>AI Crop Monitoring</h3>
+                <span class="status completed">Completed</span>
+            </div>
+
+            <p>
+                AI-powered crop health detection using drone imaging and machine learning models.
+            </p>
+
+            <div class="project-meta">
+
+                <div>
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>Start: 01 Jun 2026</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Completed: 20 Jul 2026</span>
+                </div>
+
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:100%;"></div>
+            </div>
+
+            <div class="project-footer">
+
+                <button class="btn view-btn">
+                    <i class="fa-solid fa-eye"></i> View
+                </button>
+
+                <button class="btn download-btn">
+                    <i class="fa-solid fa-download"></i> Report
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="project-box">
+
+            <div class="project-header">
+                <h3>Drone Field Survey</h3>
+                <span class="status pending">Pending</span>
+            </div>
+
+            <p>
+                Drone-based aerial survey for crop mapping and soil condition analysis.
+            </p>
+
+            <div class="project-meta">
+
+                <div>
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>Start: 05 Aug 2026</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Estimated: 25 Aug 2026</span>
+                </div>
+
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:25%;"></div>
+            </div>
+
+            <div class="project-footer">
+
+                <button class="btn view-btn">
+                    <i class="fa-solid fa-eye"></i> View
+                </button>
+
+                <button class="btn delete-btn">
+                    <i class="fa-solid fa-trash"></i> Cancel
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="client.js"></script>
+
+</body>
+
+</html>

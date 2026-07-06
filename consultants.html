@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Stackly Business</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--==========================
+SIDEBAR
+===========================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="admin.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Menu -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="admin.html" class="active">
+                <i class="fa-solid fa-gauge-high"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="farmers.html">
+                <i class="fa-solid fa-users"></i>
+                Farmers
+            </a>
+        </li>
+
+        <li>
+            <a href="consultants.html">
+                <i class="fa-solid fa-user-tie"></i>
+                Consultants
+            </a>
+        </li>
+
+        <li>
+            <a href="crop.html">
+                <i class="fa-solid fa-seedling"></i>
+                Crop Management
+            </a>
+        </li>
+
+        <li>
+            <a href="market.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Market Prices
+            </a>
+        </li>
+
+        <li>
+            <a href="setting.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--==========================
+MAIN CONTENT
+===========================-->
+
+<div class="main-content">
+
+<!--==========================
+TOPBAR
+===========================-->
+
+<header class="topbar">
+
+    <!-- Hamburger -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Page Title -->
+
+    <div class="page-title">
+
+        <h2>Admin Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="admin-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="adminEmail">
+
+                admin@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-shield"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--==================================
+CONSULTANTS MANAGEMENT SECTION
+===================================-->
+
+<section class="consultants-dashboard">
+
+    <!-- Header -->
+
+    <div class="consultants-header">
+
+        <div class="consultants-title">
+
+            <h1>Consultants Management</h1>
+
+            <p>
+                Manage agriculture consultants, monitor their
+                assignments, expertise, and availability.
+            </p>
+
+        </div>
+
+        <a href="404.html" class="add-consultant-btn">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Add New Consultant
+
+        </a>
+
+    </div>
+    
+
+    <!-- Consultant Table -->
+
+    <div class="consultant-table-wrapper">
+
+        <table class="consultant-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Name</th>
+
+                    <th>Specialization</th>
+
+                    <th>Experience</th>
+
+                    <th>Assigned Farmers</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>C001</td>
+
+                    <td>Dr. Ramesh</td>
+
+                    <td>Soil Expert</td>
+
+                    <td>10 Years</td>
+
+                    <td>45</td>
+
+                    <td>
+                        <span class="consultant-active">
+                            Active
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="consultant-view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="consultant-edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="consultant-delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>C002</td>
+
+                    <td>Priya Sharma</td>
+
+                    <td>Crop Protection</td>
+
+                    <td>8 Years</td>
+
+                    <td>38</td>
+
+                    <td>
+                        <span class="consultant-active">
+                            Active
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="consultant-view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="consultant-edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="consultant-delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>C003</td>
+
+                    <td>Vignesh Kumar</td>
+
+                    <td>Irrigation</td>
+
+                    <td>5 Years</td>
+
+                    <td>22</td>
+
+                    <td>
+                        <span class="consultant-pending">
+                            Pending
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="consultant-view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="consultant-edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="consultant-delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>C004</td>
+
+                    <td>Anitha Raj</td>
+
+                    <td>Organic Farming</td>
+
+                    <td>12 Years</td>
+
+                    <td>51</td>
+
+                    <td>
+                        <span class="consultant-active">
+                            Active
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="consultant-view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="consultant-edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="consultant-delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>C005</td>
+
+                    <td>John Peter</td>
+
+                    <td>Smart Farming</td>
+
+                    <td>9 Years</td>
+
+                    <td>40</td>
+
+                    <td>
+                        <span class="consultant-active">
+                            Active
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="consultant-view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="consultant-edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="consultant-delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Performance Cards -->
+
+    <div class="consultant-performance">
+
+        <div class="performance-card">
+
+            <i class="fa-solid fa-star"></i>
+
+            <h3>Top Consultant</h3>
+
+            <h2>Dr. Ramesh</h2>
+
+            <p>Rated 4.9/5 by Farmers</p>
+
+        </div>
+
+        <div class="performance-card">
+
+            <i class="fa-solid fa-seedling"></i>
+
+            <h3>Projects Completed</h3>
+
+            <h2>785</h2>
+
+            <p>Across Multiple Districts</p>
+
+        </div>
+
+        <div class="performance-card">
+
+            <i class="fa-solid fa-comments"></i>
+
+            <h3>Consultations</h3>
+
+            <h2>1,560</h2>
+
+            <p>This Month</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

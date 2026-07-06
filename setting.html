@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Stackly Business</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--==========================
+SIDEBAR
+===========================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="admin.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Menu -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="admin.html" class="active">
+                <i class="fa-solid fa-gauge-high"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="farmers.html">
+                <i class="fa-solid fa-users"></i>
+                Farmers
+            </a>
+        </li>
+
+        <li>
+            <a href="consultants.html">
+                <i class="fa-solid fa-user-tie"></i>
+                Consultants
+            </a>
+        </li>
+
+        <li>
+            <a href="crop.html">
+                <i class="fa-solid fa-seedling"></i>
+                Crop Management
+            </a>
+        </li>
+
+        <li>
+            <a href="market.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Market Prices
+            </a>
+        </li>
+
+        <li>
+            <a href="setting.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--==========================
+MAIN CONTENT
+===========================-->
+
+<div class="main-content">
+
+<!--==========================
+TOPBAR
+===========================-->
+
+<header class="topbar">
+
+    <!-- Hamburger -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Page Title -->
+
+    <div class="page-title">
+
+        <h2>Admin Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="admin-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="adminEmail">
+
+                admin@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-shield"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--=========================================
+SETTINGS DASHBOARD
+==========================================-->
+
+<section class="settings-dashboard">
+
+    <!-- Header -->
+
+    <div class="settings-header">
+
+        <div class="settings-title">
+
+            <h1>Settings</h1>
+
+            <p>
+                Manage your administrator profile, account preferences,
+                notification settings and system configuration.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Settings Grid -->
+
+    <div class="settings-grid">
+
+        <!--=================================
+        PROFILE SETTINGS
+        ==================================-->
+
+        <div class="settings-card">
+
+            <h2>
+                <i class="fa-solid fa-user-shield"></i>
+                Profile Settings
+            </h2>
+
+            <div class="form-group">
+
+                <label>Full Name</label>
+                <input type="text" value="" placeholder="Enter Full Name">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Email Address</label>
+                <input type="email" value="" placeholder="Enter Email">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Phone Number</label>
+                <input type="text" value="" placeholder="Enter Phone Number">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Designation</label>
+                <input type="text" value="" placeholder="Enter Designation">
+
+            </div>
+
+        </div>
+
+        <!--=================================
+        PASSWORD
+        ==================================-->
+
+        <div class="settings-card">
+
+            <h2>
+                <i class="fa-solid fa-lock"></i>
+                Change Password
+            </h2>
+
+            <div class="form-group">
+
+                <label>Current Password</label>
+                <input type="password">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>New Password</label>
+                <input type="password">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Confirm Password</label>
+                <input type="password">
+
+            </div>
+
+        </div>
+
+        <!--=================================
+        NOTIFICATIONS
+        ==================================-->
+
+        <div class="settings-card">
+
+            <h2>
+
+                <i class="fa-solid fa-bell"></i>
+
+                Notifications
+
+            </h2>
+
+            <div class="switch-row">
+
+                <span>Email Notifications</span>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+            <div class="switch-row">
+
+                <span>SMS Notifications</span>
+
+                <input type="checkbox">
+
+            </div>
+
+            <div class="switch-row">
+
+                <span>Crop Alerts</span>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+            <div class="switch-row">
+
+                <span>Market Updates</span>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+        </div>        
+
+        <!--=================================
+        SYSTEM SETTINGS
+        ==================================-->
+
+        <div class="settings-card">
+
+            <h2>
+
+                <i class="fa-solid fa-gear"></i>
+
+                System Settings
+
+            </h2>
+
+            <div class="switch-row">
+
+                <span>Auto Backup</span>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+            <div class="switch-row">
+
+                <span>Enable Maintenance Mode</span>
+
+                <input type="checkbox">
+
+            </div>
+
+            <div class="switch-row">
+
+                <span>Allow User Registration</span>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+            <div class="switch-row">
+
+                <span>Two-Factor Authentication</span>
+
+                <input type="checkbox">
+
+            </div>
+
+        </div>
+
+    <!-- Save Button -->
+
+    <div class="save-settings">
+
+        <button>
+
+            <i class="fa-solid fa-floppy-disk"></i>
+
+            Save Changes
+
+        </button>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

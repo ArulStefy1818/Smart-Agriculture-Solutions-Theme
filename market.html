@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Stackly Business</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--==========================
+SIDEBAR
+===========================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="admin.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Menu -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="admin.html" class="active">
+                <i class="fa-solid fa-gauge-high"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="farmers.html">
+                <i class="fa-solid fa-users"></i>
+                Farmers
+            </a>
+        </li>
+
+        <li>
+            <a href="consultants.html">
+                <i class="fa-solid fa-user-tie"></i>
+                Consultants
+            </a>
+        </li>
+
+        <li>
+            <a href="crop.html">
+                <i class="fa-solid fa-seedling"></i>
+                Crop Management
+            </a>
+        </li>
+
+        <li>
+            <a href="market.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Market Prices
+            </a>
+        </li>
+
+        <li>
+            <a href="setting.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--==========================
+MAIN CONTENT
+===========================-->
+
+<div class="main-content">
+
+<!--==========================
+TOPBAR
+===========================-->
+
+<header class="topbar">
+
+    <!-- Hamburger -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Page Title -->
+
+    <div class="page-title">
+
+        <h2>Admin Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="admin-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="adminEmail">
+
+                admin@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-shield"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--==================================
+MARKET PRICES MANAGEMENT
+===================================-->
+
+<section class="market-dashboard">
+
+    <!-- Header -->
+
+    <div class="market-header">
+
+        <div class="market-title">
+
+            <h1>Market Prices</h1>
+
+            <p>
+                Monitor daily crop prices, market trends,
+                price fluctuations, and trading updates
+                from different regions.
+            </p>
+
+        </div>
+
+        <a href="404.html" class="market-update-btn">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Update Prices
+
+        </a>
+
+    </div>
+
+
+    <!-- Market Price Table -->
+
+    <div class="market-table-wrapper">
+
+        <table class="market-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Crop</th>
+                    <th>Market</th>
+                    <th>Price (₹/Quintal)</th>
+                    <th>Trend</th>
+                    <th>Updated</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>MP001</td>
+
+                    <td>Paddy</td>
+
+                    <td>Chennai</td>
+
+                    <td>₹2,350</td>
+
+                    <td>
+
+                        <span class="price-up">
+
+                            <i class="fa-solid fa-arrow-up"></i>
+
+                            +5%
+
+                        </span>
+
+                    </td>
+
+                    <td>09:15 AM</td>
+
+                    <td>
+
+                        <a href="#" class="market-view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="market-edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="market-delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>MP002</td>
+
+                    <td>Tomato</td>
+
+                    <td>Madurai</td>
+
+                    <td>₹3,150</td>
+
+                    <td>
+
+                        <span class="price-down">
+
+                            <i class="fa-solid fa-arrow-down"></i>
+
+                            -3%
+
+                        </span>
+
+                    </td>
+
+                    <td>09:30 AM</td>
+
+                    <td>
+
+                        <a href="#" class="market-view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="market-edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="market-delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>MP003</td>
+
+                    <td>Banana</td>
+
+                    <td>Salem</td>
+
+                    <td>₹2,980</td>
+
+                    <td>
+
+                        <span class="price-stable">
+
+                            Stable
+
+                        </span>
+
+                    </td>
+
+                    <td>10:00 AM</td>
+
+                    <td>
+
+                        <a href="#" class="market-view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="market-edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="market-delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>MP004</td>
+
+                    <td>Sugarcane</td>
+
+                    <td>Trichy</td>
+
+                    <td>₹3,650</td>
+
+                    <td>
+
+                        <span class="price-up">
+
+                            <i class="fa-solid fa-arrow-up"></i>
+
+                            +2%
+
+                        </span>
+
+                    </td>
+
+                    <td>10:20 AM</td>
+
+                    <td>
+
+                        <a href="#" class="market-view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="market-edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="market-delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>MP005</td>
+
+                    <td>Groundnut</td>
+
+                    <td>Coimbatore</td>
+
+                    <td>₹5,120</td>
+
+                    <td>
+
+                        <span class="price-up">
+
+                            <i class="fa-solid fa-arrow-up"></i>
+
+                            +7%
+
+                        </span>
+
+                    </td>
+
+                    <td>11:00 AM</td>
+
+                    <td>
+
+                        <a href="#" class="market-view-btn">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </a>
+
+                        <a href="#" class="market-edit-btn">
+
+                            <i class="fa-solid fa-pen"></i>
+
+                        </a>
+
+                        <a href="#" class="market-delete-btn">
+
+                            <i class="fa-solid fa-trash"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Market Insights -->
+
+    <div class="market-insights">
+
+        <div class="market-insight-card">
+
+            <i class="fa-solid fa-fire"></i>
+
+            <h3>Highest Demand</h3>
+
+            <h2>Groundnut</h2>
+
+            <p>Demand increased by 18% today.</p>
+
+        </div>
+
+        <div class="market-insight-card">
+
+            <i class="fa-solid fa-coins"></i>
+
+            <h3>Average Price</h3>
+
+            <h2>₹3,450</h2>
+
+            <p>Across all monitored markets.</p>
+
+        </div>
+
+        <div class="market-insight-card">
+
+            <i class="fa-solid fa-earth-asia"></i>
+
+            <h3>Top Trading Region</h3>
+
+            <h2>Coimbatore</h2>
+
+            <p>Highest crop trading volume.</p>
+
+        </div>
+
+        <div class="market-insight-card">
+
+            <i class="fa-solid fa-bullhorn"></i>
+
+            <h3>Market Alert</h3>
+
+            <h2>Price Rise</h2>
+
+            <p>Paddy prices expected to increase tomorrow.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

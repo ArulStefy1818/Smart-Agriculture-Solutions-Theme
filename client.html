@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Client Dashboard | Smart Agriculture Solutions</title>
+
+<link rel="stylesheet" href="client.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--====================================
+SIDEBAR
+=====================================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="client.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Smart Agriculture Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="client.html"> 
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="my-projects.html">
+                <i class="fa-solid fa-seedling"></i>
+                My Projects
+            </a>
+        </li>
+
+        <li>
+            <a href="crop-monitoring.html">
+                <i class="fa-solid fa-leaf"></i>
+                Crop Monitoring
+            </a>
+        </li>
+
+        <li>
+            <a href="iot-devices.html">
+                <i class="fa-solid fa-microchip"></i>
+                IoT Devices
+            </a>
+        </li>
+
+        <li>
+            <a href="analytics.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--====================================
+MAIN CONTENT
+=====================================-->
+
+<div class="main-content">
+
+<!--====================================
+TOPBAR
+=====================================-->
+
+<header class="topbar">
+
+    <!-- Menu -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Title -->
+
+    <div class="page-title">
+
+        <h2>Client Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="client-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="clientEmail">
+
+                client@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="client-profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--====================================
+DASHBOARD CONTENT
+=====================================-->
+
+<section class="dashboard-home">
+
+    <div class="dashboard-heading">
+
+        <h1>Welcome to Smart Agriculture Solutions</h1>
+
+        <p>
+            Monitor your agricultural projects, IoT devices,
+            crop health, analytics and service requests from one dashboard.
+        </p>
+
+    </div>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-seedling"></i>
+
+            <h3>Active Projects</h3>
+
+            <h2>08</h2>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-microchip"></i>
+
+            <h3>Connected Devices</h3>
+
+            <h2>14</h2>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-cloud-sun-rain"></i>
+
+            <h3>Weather Updates</h3>
+
+            <h2>Live</h2>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            <h3>Crop Health</h3>
+
+            <h2>96%</h2>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--====================================
+PROJECT PROGRESS
+=====================================-->
+
+<section class="project-progress">
+
+    <div class="section-title">
+        <h2>My Agriculture Projects</h2>
+    </div>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <h3>Smart Irrigation System</h3>
+            <p>Status: <span>In Progress</span></p>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:75%;"></div>
+            </div>
+
+            <small>75% Completed</small>
+        </div>
+
+        <div class="project-card">
+            <h3>AI Crop Monitoring</h3>
+            <p>Status: <span>Completed</span></p>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:100%;"></div>
+            </div>
+
+            <small>Completed</small>
+        </div>
+
+        <div class="project-card">
+            <h3>Drone Field Survey</h3>
+            <p>Status: <span>Pending</span></p>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:30%;"></div>
+            </div>
+
+            <small>30% Completed</small>
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="client.js"></script>
+
+</body>
+
+</html>

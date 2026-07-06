@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Client Dashboard | Smart Agriculture Solutions</title>
+
+<link rel="stylesheet" href="client.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--====================================
+SIDEBAR
+=====================================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="client.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Smart Agriculture Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="client.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="my-projects.html">
+                <i class="fa-solid fa-seedling"></i>
+                My Projects
+            </a>
+        </li>
+
+        <li>
+            <a href="crop-monitoring.html">
+                <i class="fa-solid fa-leaf"></i>
+                Crop Monitoring
+            </a>
+        </li>
+
+        <li>
+            <a href="iot-devices.html">
+                <i class="fa-solid fa-microchip"></i>
+                IoT Devices
+            </a>
+        </li>
+
+        <li>
+            <a href="analytics.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--====================================
+MAIN CONTENT
+=====================================-->
+
+<div class="main-content">
+
+<!--====================================
+TOPBAR
+=====================================-->
+
+<header class="topbar">
+
+    <!-- Menu -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Title -->
+
+    <div class="page-title">
+
+        <h2>Client Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="client-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="clientEmail">
+
+                client@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="client-profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--====================================
+ANALYTICS SECTION
+=====================================-->
+
+<section class="analytics-section">
+
+    <div class="section-title">
+        <h2>Farm Analytics Dashboard</h2>
+        <p>Real-time insights on crop performance, yield prediction, and smart farming data.</p>
+    </div>
+
+    <!-- CHART SECTION -->
+    <div class="analytics-charts">
+
+        <div class="chart-box">
+            <h3>Crop Yield Trend</h3>
+            <div class="chart-placeholder">
+                📈 Line Chart Area
+            </div>
+        </div>
+
+        <div class="chart-box">
+            <h3>Soil Health Distribution</h3>
+            <div class="chart-placeholder">
+                📊 Pie Chart Area
+            </div>
+        </div>
+
+    </div>
+
+    <!-- DATA INSIGHTS -->
+    <div class="analytics-insights">
+
+        <div class="insight-box">
+            <h3>AI Prediction</h3>
+            <p>Expected yield increase of <b>22%</b> in next harvest cycle based on current data.</p>
+        </div>
+
+        <div class="insight-box">
+            <h3>Alerts</h3>
+            <ul>
+                <li>⚠ Low moisture detected in Field F-103</li>
+                <li>✔ Irrigation optimization active</li>
+                <li>✔ Weather conditions favorable</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="client.js"></script>
+
+</body>
+
+</html>

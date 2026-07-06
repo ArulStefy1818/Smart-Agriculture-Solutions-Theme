@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Client Dashboard | Smart Agriculture Solutions</title>
+
+<link rel="stylesheet" href="client.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--====================================
+SIDEBAR
+=====================================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="client.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Smart Agriculture Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="client.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="my-projects.html">
+                <i class="fa-solid fa-seedling"></i>
+                My Projects
+            </a>
+        </li>
+
+        <li>
+            <a href="crop-monitoring.html">
+                <i class="fa-solid fa-leaf"></i>
+                Crop Monitoring
+            </a>
+        </li>
+
+        <li>
+            <a href="iot-devices.html">
+                <i class="fa-solid fa-microchip"></i>
+                IoT Devices
+            </a>
+        </li>
+
+        <li>
+            <a href="analytics.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--====================================
+MAIN CONTENT
+=====================================-->
+
+<div class="main-content">
+
+<!--====================================
+TOPBAR
+=====================================-->
+
+<header class="topbar">
+
+    <!-- Menu -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Title -->
+
+    <div class="page-title">
+
+        <h2>Client Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="client-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="clientEmail">
+
+                client@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="client-profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--====================================
+IOT DEVICES SECTION
+=====================================-->
+
+<section class="iot-devices">
+
+    <div class="section-title">
+        <h2>IoT Devices Management</h2>
+        <p>Monitor and control all smart farming devices connected in your fields.</p>
+    </div>
+
+    <!-- Device Summary Cards -->
+    <div class="iot-summary">
+
+        <div class="iot-card">
+            <i class="fa-solid fa-satellite-dish"></i>
+            <h3>Active Devices</h3>
+            <h2>14</h2>
+        </div>
+
+        <div class="iot-card">
+            <i class="fa-solid fa-wifi"></i>
+            <h3>Connected</h3>
+            <h2>12</h2>
+        </div>
+
+        <div class="iot-card">
+            <i class="fa-solid fa-battery-full"></i>
+            <h3>Battery Status</h3>
+            <h2>Good</h2>
+        </div>
+
+        <div class="iot-card">
+            <i class="fa-solid fa-signal"></i>
+            <h3>Network Strength</h3>
+            <h2>Strong</h2>
+        </div>
+
+    </div>
+
+    <!-- Device List -->
+    <div class="iot-table-wrapper">
+
+        <table class="iot-table">
+
+            <thead>
+                <tr>
+                    <th>Device ID</th>
+                    <th>Device Name</th>
+                    <th>Type</th>
+                    <th>Field</th>
+                    <th>Status</th>
+                    <th>Last Active</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>DEV-001</td>
+                    <td>Soil Moisture Sensor</td>
+                    <td>Sensor</td>
+                    <td>F-101</td>
+                    <td><span class="status active">Active</span></td>
+                    <td>2 min ago</td>
+                    <td><button class="btn view-btn"><i class="fa-solid fa-eye"></i> View</button></td>
+                </tr>
+
+                <tr>
+                    <td>DEV-002</td>
+                    <td>Smart Irrigation Pump</td>
+                    <td>Actuator</td>
+                    <td>F-102</td>
+                    <td><span class="status active">Active</span></td>
+                    <td>5 min ago</td>
+                    <td><button class="btn update-btn"><i class="fa-solid fa-gear"></i> Control</button></td>
+                </tr>
+
+                <tr>
+                    <td>DEV-003</td>
+                    <td>Weather Station</td>
+                    <td>Sensor</td>
+                    <td>F-103</td>
+                    <td><span class="status inactive">Idle</span></td>
+                    <td>1 hr ago</td>
+                    <td><button class="btn view-btn"><i class="fa-solid fa-eye"></i> View</button></td>
+                </tr>
+
+                <tr>
+                    <td>DEV-004</td>
+                    <td>Drone Controller</td>
+                    <td>Drone</td>
+                    <td>F-104</td>
+                    <td><span class="status maintenance">Maintenance</span></td>
+                    <td>Yesterday</td>
+                    <td><button class="btn download-btn"><i class="fa-solid fa-download"></i> Logs</button></td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Device Control Panel -->
+    <div class="iot-control">
+
+        <div class="control-box">
+            <h3>System Controls</h3>
+            <a href="404.html"><button class="btn update-btn">Restart All Devices</button></a>
+            <a><button class="btn view-btn">Run Diagnostics</button></a>
+        </div>
+
+        <div class="control-box">
+            <h3>Alerts</h3>
+            <ul>
+                <li>⚠ Low battery detected in DEV-003</li>
+                <li>✔ All irrigation systems running normally</li>
+                <li>✔ Network stable across all fields</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="client.js"></script>
+
+</body>
+
+</html>

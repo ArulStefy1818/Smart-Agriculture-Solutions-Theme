@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Stackly Business</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--==========================
+SIDEBAR
+===========================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="admin.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Menu -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="admin.html" class="active">
+                <i class="fa-solid fa-gauge-high"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="farmers.html">
+                <i class="fa-solid fa-users"></i>
+                Farmers
+            </a>
+        </li>
+
+        <li>
+            <a href="consultants.html">
+                <i class="fa-solid fa-user-tie"></i>
+                Consultants
+            </a>
+        </li>
+
+        <li>
+            <a href="crop.html">
+                <i class="fa-solid fa-seedling"></i>
+                Crop Management
+            </a>
+        </li>
+
+        <li>
+            <a href="market.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Market Prices
+            </a>
+        </li>
+
+        <li>
+            <a href="setting.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--==========================
+MAIN CONTENT
+===========================-->
+
+<div class="main-content">
+
+<!--==========================
+TOPBAR
+===========================-->
+
+<header class="topbar">
+
+    <!-- Hamburger -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Page Title -->
+
+    <div class="page-title">
+
+        <h2>Admin Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="admin-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="adminEmail">
+
+                admin@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-shield"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--==================================
+CROP MANAGEMENT SECTION
+===================================-->
+
+<section class="crop-dashboard">
+
+    <!-- Header -->
+
+    <div class="crop-header">
+
+        <div class="crop-title">
+
+            <h1>Crop Management</h1>
+
+            <p>
+                Monitor crop cultivation, growth stages,
+                harvest status, and crop health across farms.
+            </p>
+
+        </div>
+
+        <a href="404.html" class="add-crop-btn">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add New Crop
+
+        </a>
+
+    </div>
+
+    <!-- Statistics -->
+
+    <div class="crop-stats-grid">
+
+        <div class="crop-stat-card">
+
+            <div class="crop-stat-icon">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+
+            <div>
+
+                <h2>540</h2>
+
+                <p>Total Crops</p>
+
+            </div>
+
+        </div>
+
+        <div class="crop-stat-card">
+
+            <div class="crop-stat-icon">
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+
+            <div>
+
+                <h2>420</h2>
+
+                <p>Healthy Crops</p>
+
+            </div>
+
+        </div>
+
+        <div class="crop-stat-card">
+
+            <div class="crop-stat-icon">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+
+            <div>
+
+                <h2>35</h2>
+
+                <p>Disease Alerts</p>
+
+            </div>
+
+        </div>
+
+        <div class="crop-stat-card">
+
+            <div class="crop-stat-icon">
+                <i class="fa-solid fa-wheat-awn"></i>
+            </div>
+
+            <div>
+
+                <h2>185</h2>
+
+                <p>Ready to Harvest</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Crop Table -->
+
+    <div class="crop-table-wrapper">
+
+        <table class="crop-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Crop Name</th>
+
+                    <th>Farmer</th>
+
+                    <th>Area</th>
+
+                    <th>Growth Stage</th>
+
+                    <th>Health</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>CR001</td>
+
+                    <td>Paddy</td>
+
+                    <td>Arun Kumar</td>
+
+                    <td>8 Acres</td>
+
+                    <td>Vegetative</td>
+
+                    <td>
+                        <span class="crop-healthy">
+                            Healthy
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="crop-view-btn">
+                            <i class="fa-solid fa-eye"></i>
+                        </a>
+
+                        <a href="#" class="crop-edit-btn">
+                            <i class="fa-solid fa-pen"></i>
+                        </a>
+
+                        <a href="#" class="crop-delete-btn">
+                            <i class="fa-solid fa-trash"></i>
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>CR002</td>
+
+                    <td>Tomato</td>
+
+                    <td>Rajesh</td>
+
+                    <td>5 Acres</td>
+
+                    <td>Flowering</td>
+
+                    <td>
+                        <span class="crop-healthy">
+                            Healthy
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="crop-view-btn">
+                            <i class="fa-solid fa-eye"></i>
+                        </a>
+
+                        <a href="#" class="crop-edit-btn">
+                            <i class="fa-solid fa-pen"></i>
+                        </a>
+
+                        <a href="#" class="crop-delete-btn">
+                            <i class="fa-solid fa-trash"></i>
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>CR003</td>
+
+                    <td>Banana</td>
+
+                    <td>Karthik</td>
+
+                    <td>12 Acres</td>
+
+                    <td>Harvest</td>
+
+                    <td>
+                        <span class="crop-warning">
+                            Disease Risk
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="crop-view-btn">
+                            <i class="fa-solid fa-eye"></i>
+                        </a>
+
+                        <a href="#" class="crop-edit-btn">
+                            <i class="fa-solid fa-pen"></i>
+                        </a>
+
+                        <a href="#" class="crop-delete-btn">
+                            <i class="fa-solid fa-trash"></i>
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>CR004</td>
+
+                    <td>Sugarcane</td>
+
+                    <td>Vijay</td>
+
+                    <td>10 Acres</td>
+
+                    <td>Growing</td>
+
+                    <td>
+                        <span class="crop-healthy">
+                            Healthy
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="crop-view-btn">
+                            <i class="fa-solid fa-eye"></i>
+                        </a>
+
+                        <a href="#" class="crop-edit-btn">
+                            <i class="fa-solid fa-pen"></i>
+                        </a>
+
+                        <a href="#" class="crop-delete-btn">
+                            <i class="fa-solid fa-trash"></i>
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>CR005</td>
+
+                    <td>Groundnut</td>
+
+                    <td>Suresh</td>
+
+                    <td>6 Acres</td>
+
+                    <td>Seedling</td>
+
+                    <td>
+                        <span class="crop-healthy">
+                            Healthy
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="crop-view-btn">
+                            <i class="fa-solid fa-eye"></i>
+                        </a>
+
+                        <a href="#" class="crop-edit-btn">
+                            <i class="fa-solid fa-pen"></i>
+                        </a>
+
+                        <a href="#" class="crop-delete-btn">
+                            <i class="fa-solid fa-trash"></i>
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Crop Summary -->
+
+    <div class="crop-summary">
+
+        <div class="crop-summary-card">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3>Growth Rate</h3>
+
+            <h2>94%</h2>
+
+            <p>Excellent Growth This Month</p>
+
+        </div>
+
+        <div class="crop-summary-card">
+
+            <i class="fa-solid fa-cloud-rain"></i>
+
+            <h3>Water Requirement</h3>
+
+            <h2>72%</h2>
+
+            <p>Irrigation Running Normally</p>
+
+        </div>
+
+        <div class="crop-summary-card">
+
+            <i class="fa-solid fa-bug"></i>
+
+            <h3>Pest Alerts</h3>
+
+            <h2>09</h2>
+
+            <p>Immediate Attention Required</p>
+
+        </div>
+
+        <div class="crop-summary-card">
+
+            <i class="fa-solid fa-truck"></i>
+
+            <h3>Harvest Ready</h3>
+
+            <h2>185</h2>
+
+            <p>Ready for Market Distribution</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

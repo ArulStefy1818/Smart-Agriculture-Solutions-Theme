@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Client Dashboard | Smart Agriculture Solutions</title>
+
+<link rel="stylesheet" href="client.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--====================================
+SIDEBAR
+=====================================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="client.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Smart Agriculture Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="client.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="my-projects.html">
+                <i class="fa-solid fa-seedling"></i>
+                My Projects
+            </a>
+        </li>
+
+        <li>
+            <a href="crop-monitoring.html">
+                <i class="fa-solid fa-leaf"></i>
+                Crop Monitoring
+            </a>
+        </li>
+
+        <li>
+            <a href="iot-devices.html">
+                <i class="fa-solid fa-microchip"></i>
+                IoT Devices
+            </a>
+        </li>
+
+        <li>
+            <a href="analytics.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </a>
+        </li>
+
+        <li>
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--====================================
+MAIN CONTENT
+=====================================-->
+
+<div class="main-content">
+
+<!--====================================
+TOPBAR
+=====================================-->
+
+<header class="topbar">
+
+    <!-- Menu -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Title -->
+
+    <div class="page-title">
+
+        <h2>Client Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="client-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="clientEmail">
+
+                client@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="client-profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--====================================
+CROP MONITORING SECTION
+=====================================-->
+
+<section class="crop-monitoring">
+
+    <div class="section-title">
+        <h2>Crop Monitoring Dashboard</h2>
+        <p>Real-time monitoring of crop health, soil conditions, and field analytics.</p>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="crop-summary">
+
+        <div class="crop-card">
+            <i class="fa-solid fa-seedling"></i>
+            <h3>Active Fields</h3>
+            <h2>12</h2>
+        </div>
+
+        <div class="crop-card">
+            <i class="fa-solid fa-leaf"></i>
+            <h3>Healthy Crops</h3>
+            <h2>89%</h2>
+        </div>
+
+        <div class="crop-card">
+            <i class="fa-solid fa-droplet"></i>
+            <h3>Soil Moisture</h3>
+            <h2>64%</h2>
+        </div>
+
+        <div class="crop-card">
+            <i class="fa-solid fa-cloud-sun"></i>
+            <h3>Weather Status</h3>
+            <h2>Good</h2>
+        </div>
+
+    </div>
+
+    <!-- Field Monitoring Table -->
+    <div class="crop-table-wrapper">
+
+        <table class="crop-table">
+
+            <thead>
+                <tr>
+                    <th>Field ID</th>
+                    <th>Crop Type</th>
+                    <th>Stage</th>
+                    <th>Health</th>
+                    <th>Moisture</th>
+                    <th>Temperature</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>F-101</td>
+                    <td>Wheat</td>
+                    <td>Growth</td>
+                    <td>Good</td>
+                    <td>62%</td>
+                    <td>28°C</td>
+                    <td><span class="status good">Stable</span></td>
+                </tr>
+
+                <tr>
+                    <td>F-102</td>
+                    <td>Rice</td>
+                    <td>Vegetative</td>
+                    <td>Excellent</td>
+                    <td>71%</td>
+                    <td>30°C</td>
+                    <td><span class="status excellent">Healthy</span></td>
+                </tr>
+
+                <tr>
+                    <td>F-103</td>
+                    <td>Corn</td>
+                    <td>Early Stage</td>
+                    <td>Moderate</td>
+                    <td>55%</td>
+                    <td>26°C</td>
+                    <td><span class="status warning">Needs Water</span></td>
+                </tr>
+
+                <tr>
+                    <td>F-104</td>
+                    <td>Sugarcane</td>
+                    <td>Mature</td>
+                    <td>Good</td>
+                    <td>68%</td>
+                    <td>29°C</td>
+                    <td><span class="status good">Stable</span></td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Sensor Insights -->
+    <div class="sensor-section">
+
+        <div class="sensor-box">
+            <h3>Soil Sensor Data</h3>
+            <p>pH Level: 6.8</p>
+            <p>Nitrogen: Medium</p>
+            <p>Potassium: High</p>
+        </div>
+
+        <div class="sensor-box">
+            <h3>IoT Alerts</h3>
+            <ul>
+                <li>✔ Irrigation system active in F-103</li>
+                <li>⚠ Low moisture detected in Field F-103</li>
+                <li>✔ Drone scan completed</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<script src="client.js"></script>
+
+</body>
+
+</html>

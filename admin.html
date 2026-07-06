@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | Stackly Business</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--==========================
+SIDEBAR
+===========================-->
+
+<aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+
+    <div class="sidebar-logo">
+
+        <a href="admin.html">
+
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+        </a>
+
+    </div>
+
+    <!-- Close Button -->
+
+    <div class="close-sidebar" id="closeSidebar">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </div>
+
+    <!-- Menu -->
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="admin.html" class="active">
+                <i class="fa-solid fa-gauge-high"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="farmers.html">
+                <i class="fa-solid fa-users"></i>
+                Farmers
+            </a>
+        </li>
+
+        <li>
+            <a href="consultants.html">
+                <i class="fa-solid fa-user-tie"></i>
+                Consultants
+            </a>
+        </li>
+
+        <li>
+            <a href="crop.html">
+                <i class="fa-solid fa-seedling"></i>
+                Crop Management
+            </a>
+        </li>
+
+        <li>
+            <a href="market.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Market Prices
+            </a>
+        </li>
+
+
+        <li>
+            <a href="setting.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!--==========================
+MAIN CONTENT
+===========================-->
+
+<div class="main-content">
+
+<!--==========================
+TOPBAR
+===========================-->
+
+<header class="topbar">
+
+    <!-- Hamburger -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+    <!-- Page Title -->
+
+    <div class="page-title">
+
+        <h2>Admin Dashboard</h2>
+
+    </div>
+
+    <!-- Right -->
+
+    <div class="topbar-right">
+
+        <div class="admin-email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="adminEmail">
+
+                admin@gmail.com
+
+            </span>
+
+        </div>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-shield"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--==========================
+DASHBOARD CONTENT
+===========================-->
+
+<section class="dashboard">
+
+    <h1>
+
+        Welcome Administrator 👋
+
+    </h1>
+
+    <p>
+
+        Manage your Smart Agriculture Platform,
+        monitor farmers, crop analytics,
+        weather insights, irrigation systems,
+        drone surveillance and business reports.
+
+    </p>
+
+</section>
+
+<!--==========================
+DASHBOARD CARDS
+===========================-->
+
+<section class="dashboard-cards">
+
+    <div class="card">
+
+        <div class="card-icon">
+            <i class="fa-solid fa-users"></i>
+        </div>
+
+        <div class="card-content">
+            <h3>Total Farmers</h3>
+            <h2>1,250</h2>
+            <span>+15% This Month</span>
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="card-icon">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+
+        <div class="card-content">
+            <h3>Active Crops</h3>
+            <h2>540</h2>
+            <span>Healthy Growth</span>
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="card-icon">
+            <i class="fa-solid fa-cloud-sun"></i>
+        </div>
+
+        <div class="card-content">
+            <h3>Weather Alerts</h3>
+            <h2>06</h2>
+            <span>Updated Today</span>
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="card-icon">
+            <i class="fa-solid fa-chart-line"></i>
+        </div>
+
+        <div class="card-content">
+            <h3>Total Revenue</h3>
+            <h2>₹8.5L</h2>
+            <span>+20% Growth</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!--==========================
+RECENT ACTIVITIES
+===========================-->
+
+<section class="activity-section">
+
+    <div class="activity-box">
+
+        <h2>Recent Activities</h2>
+
+        <ul>
+
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                New farmer registered successfully.
+            </li>
+
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Crop monitoring report generated.
+            </li>
+
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Weather alert sent to farmers.
+            </li>
+
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Irrigation schedule updated.
+            </li>
+
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                Drone survey completed.
+            </li>
+
+        </ul>
+
+    </div>
+
+    <div class="weather-box">
+
+        <h2>Today's Weather</h2>
+
+        <i class="fa-solid fa-cloud-sun weather-icon"></i>
+
+        <h3>30°C</h3>
+
+        <p>Sunny</p>
+
+        <span>Humidity : 65%</span>
+
+        <span>Wind : 12 km/h</span>
+
+    </div>
+
+</section>
+
+<!--==========================
+RECENT FARMERS
+===========================-->
+
+<section class="table-section">
+
+    <h2>Recently Registered Farmers</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+
+                <th>Name</th>
+
+                <th>Village</th>
+
+                <th>Crop</th>
+
+                <th>Status</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>001</td>
+
+                <td>Arun Kumar</td>
+
+                <td>Chennai</td>
+
+                <td>Paddy</td>
+
+                <td><span class="active-status">Active</span></td>
+
+            </tr>
+
+            <tr>
+
+                <td>002</td>
+
+                <td>Rajesh</td>
+
+                <td>Madurai</td>
+
+                <td>Tomato</td>
+
+                <td><span class="active-status">Active</span></td>
+
+            </tr>
+
+            <tr>
+
+                <td>003</td>
+
+                <td>Suresh</td>
+
+                <td>Salem</td>
+
+                <td>Banana</td>
+
+                <td><span class="pending-status">Pending</span></td>
+
+            </tr>
+
+            <tr>
+
+                <td>004</td>
+
+                <td>Karthik</td>
+
+                <td>Trichy</td>
+
+                <td>Groundnut</td>
+
+                <td><span class="active-status">Active</span></td>
+
+            </tr>
+
+            <tr>
+
+                <td>005</td>
+
+                <td>Vijay</td>
+
+                <td>Coimbatore</td>
+
+                <td>Sugarcane</td>
+
+                <td><span class="active-status">Active</span></td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<!--==========================
+SYSTEM STATUS
+===========================-->
+
+<section class="system-status">
+
+    <h2>System Overview</h2>
+
+    <div class="status-grid">
+
+        <div class="status-card">
+
+            <i class="fa-solid fa-database"></i>
+
+            <h3>Database</h3>
+
+            <p>Running Normally</p>
+
+        </div>
+
+        <div class="status-card">
+
+            <i class="fa-solid fa-satellite-dish"></i>
+
+            <h3>IoT Devices</h3>
+
+            <p>58 Connected</p>
+
+        </div>
+
+        <div class="status-card">
+
+            <i class="fa-solid fa-helicopter"></i>
+
+            <h3>Drones</h3>
+
+            <p>12 Active</p>
+
+        </div>
+
+        <div class="status-card">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h3>Security</h3>
+
+            <p>Protected</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<!--==========================
+JAVASCRIPT
+===========================-->
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>
